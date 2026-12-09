@@ -58,21 +58,45 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🌆 <a href="https://github.com/warismittal/urbanpulse">UrbanPulse</a> — a city that thinks</h4>
-      <sub>Smart-city platform: traffic simulation with CV congestion detection, adaptive signals and ambulance priority, emergency scenarios, surveillance analytics, AQI prediction and a citizen app.</sub><br/><br/>
-      <a href="https://urbanpulse-snowy.vercel.app"><img src="https://img.shields.io/badge/%E2%97%8F%20live-39d353?style=flat-square&labelColor=0d1117"/></a> <img src="https://img.shields.io/badge/Next.js-0d1117?style=flat-square&logo=nextdotjs&logoColor=f0f6fc"/> <img src="https://img.shields.io/badge/OpenCV-0d1117?style=flat-square&logo=opencv&logoColor=7cffcb"/> <img src="https://img.shields.io/badge/ML-0d1117?style=flat-square"/>
+      <h4>💬 <a href="https://github.com/warismittal/kidda-g">Kidda-G</a> — chat, but make it Gen Z</h4>
+      <sub>Dating app with WhatsApp-style real-time chat: groups, voice notes, view-once media, live translation, status, a reels-style feed and an AI chatbot.</sub><br/><br/>
+      <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=f7df1e"/> <img src="https://img.shields.io/badge/Real--time%20chat-0d1117?style=flat-square"/> <img src="https://img.shields.io/badge/AI%20chatbot-0d1117?style=flat-square"/>
     </td>
     <td width="50%" valign="top">
-      <h4>📈 <a href="https://github.com/warismittal/VARWIX">VARWIX</a> — finance meets ML</h4>
-      <sub>Financial data-science platform with its own brand: React front end, Spring Boot core, Python analytics engine. Deployed on Render.</sub><br/><br/>
-      <img src="https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=7cffcb"/> <img src="https://img.shields.io/badge/Spring%20Boot-0d1117?style=flat-square&logo=springboot&logoColor=39d353"/> <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=26a641"/>
+      <h4>🌆 <a href="https://github.com/warismittal/urbanpulse">UrbanPulse</a> — a city that thinks</h4>
+      <sub>3D smart-city digital twin: edge-AI traffic with adaptive signals and ambulance priority, emergency simulation, CV surveillance, air-quality prediction, a citizen app and role-based login.</sub><br/><br/>
+      <a href="https://urbanpulse-snowy.vercel.app"><img src="https://img.shields.io/badge/%E2%97%8F%20live-39d353?style=flat-square&labelColor=0d1117"/></a> <img src="https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=3178c6"/> <img src="https://img.shields.io/badge/Next.js-0d1117?style=flat-square&logo=nextdotjs&logoColor=f0f6fc"/> <img src="https://img.shields.io/badge/OpenCV-0d1117?style=flat-square&logo=opencv&logoColor=7cffcb"/>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🏘️ <a href="https://ideociety.vercel.app">Ideociety</a> — the society that runs itself</h4>
-      <sub>Smart residential society platform — residents, admins and explainable AI in one place.</sub><br/><br/>
-      <a href="https://ideociety.vercel.app"><img src="https://img.shields.io/badge/%E2%97%8F%20live-39d353?style=flat-square&labelColor=0d1117"/></a> <img src="https://img.shields.io/badge/Spring%20Boot-0d1117?style=flat-square&logo=springboot&logoColor=39d353"/> <img src="https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=7cffcb"/> <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=26a641"/>
+      <h4>🔎 <a href="https://github.com/warismittal/QueryAI">QueryAI</a> — talk to your data</h4>
+      <sub>Text-to-SQL analytics platform: ask a question in plain English, get the query, the result and the chart.</sub><br/><br/>
+      <img src="https://img.shields.io/badge/Spring%20Boot-0d1117?style=flat-square&logo=springboot&logoColor=39d353"/> <img src="https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=7cffcb"/> <img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=7cffcb"/> <img src="https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=26a641"/>
+    </td>
+    <td width="50%" valign="top">
+      <h4>☕ <a href="https://github.com/warismittal/lofi-coffee">Lofi Coffee</a> — music that tells stories</h4>
+      <sub>A storytelling music and podcast app with cassette-and-vinyl soul, powered by NLP and computer vision instead of endless menus.</sub><br/><br/>
+      <img src="https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=3178c6"/> <img src="https://img.shields.io/badge/NLP-0d1117?style=flat-square"/> <img src="https://img.shields.io/badge/Computer%20Vision-0d1117?style=flat-square"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📈 <a href="https://github.com/warismittal/VARWIX">VARWIX</a> — finance meets ML</h4>
+      <sub>AI-powered fintech platform for wealth management, investment analytics and financial digital twins — React front end, Spring Boot core, Python analytics engine.</sub><br/><br/>
+      <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=26a641"/> <img src="https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=7cffcb"/> <img src="https://img.shields.io/badge/Spring%20Boot-0d1117?style=flat-square&logo=springboot&logoColor=39d353"/>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🧊 <a href="https://github.com/warismittal/freenerf-nerfstudio">Sparse-view NeRF</a> — 3D from a handful of photos</h4>
+      <sub>FreeNeRF in nerfstudio, measuring how much a frequency prior closes the gap between 100 and 8 input views — tested on real scenes we captured ourselves.</sub><br/><br/>
+      <img src="https://img.shields.io/badge/PyTorch-0d1117?style=flat-square&logo=pytorch&logoColor=39d353"/> <img src="https://img.shields.io/badge/nerfstudio-0d1117?style=flat-square"/> <img src="https://img.shields.io/badge/NeRF-0d1117?style=flat-square"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>👁️ <a href="https://github.com/warismittal/eyeverse-x">EYEVERSE-X</a> — a virtual eye for XR</h4>
+      <sub>Synthetic eye-movement simulation built in Blender for the Samsung R&D XR Hackathon 2026 (Track 1), with team The tietans.</sub><br/><br/>
+      <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=26a641"/> <img src="https://img.shields.io/badge/Blender-0d1117?style=flat-square&logo=blender&logoColor=f5792a"/> <img src="https://img.shields.io/badge/XR-0d1117?style=flat-square"/>
     </td>
     <td width="50%" valign="top">
       <h4>✍️ <a href="https://github.com/warismittal/hmer">HMER</a> — handwriting → LaTeX</h4>
@@ -82,41 +106,31 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🧊 Sparse-view NeRF — 3D from a handful of photos</h4>
-      <sub>FreeNeRF reproduced in nerfstudio, plus a plain-PyTorch cross-check, tested on real scenes we captured ourselves — a laptop desk and mirror cubes.</sub><br/><br/>
-      <img src="https://img.shields.io/badge/PyTorch-0d1117?style=flat-square&logo=pytorch&logoColor=39d353"/> <img src="https://img.shields.io/badge/nerfstudio-0d1117?style=flat-square"/> <img src="https://img.shields.io/badge/NeRF-0d1117?style=flat-square"/>
+      <h4>🖋️ <a href="https://github.com/warismittal/waris-portfolio">Built in the Quiet Hours</a> — my portfolio</h4>
+      <sub>Desk-themed portfolio: a pencil-sketch intro, a WebGL desk, a TEDx stage, a project expo and a 3D art gallery.</sub><br/><br/>
+      <a href="https://waris-portfolio-eta.vercel.app"><img src="https://img.shields.io/badge/%E2%97%8F%20live-39d353?style=flat-square&labelColor=0d1117"/></a> <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=f7df1e"/> <img src="https://img.shields.io/badge/WebGL-0d1117?style=flat-square&logo=webgl&logoColor=f0f6fc"/>
     </td>
     <td width="50%" valign="top">
-      <h4>🕵️ Deepfake Detector — see the seams</h4>
-      <sub>Detects face-swaps and edited images, then uses Grad-CAM to light up exactly where the image was tampered with.</sub><br/><br/>
-      <img src="https://img.shields.io/badge/PyTorch-0d1117?style=flat-square&logo=pytorch&logoColor=39d353"/> <img src="https://img.shields.io/badge/OpenCV-0d1117?style=flat-square&logo=opencv&logoColor=7cffcb"/> <img src="https://img.shields.io/badge/Grad--CAM-0d1117?style=flat-square"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>💬 Kidda-G — chat, but make it Gen Z</h4>
-      <sub>Dating app with WhatsApp-style real-time chat: groups, voice notes, view-once media, live translation, status, a reels-style feed and an AI chatbot.</sub><br/><br/>
-      <img src="https://img.shields.io/badge/Real--time%20chat-0d1117?style=flat-square"/> <img src="https://img.shields.io/badge/AI%20chatbot-0d1117?style=flat-square"/> <img src="https://img.shields.io/badge/Translation-0d1117?style=flat-square"/>
-    </td>
-    <td width="50%" valign="top">
-      <h4>☕ Lofi Coffee — music that tells stories</h4>
-      <sub>A storytelling music and podcast app with cassette-and-vinyl soul, powered by NLP and computer vision instead of endless menus.</sub><br/><br/>
-      <img src="https://img.shields.io/badge/NLP-0d1117?style=flat-square"/> <img src="https://img.shields.io/badge/Computer%20Vision-0d1117?style=flat-square"/> <img src="https://img.shields.io/badge/Music%20%26%20podcasts-0d1117?style=flat-square"/>
+      <h4>🔬 <a href="https://github.com/warismittal/Micro-level-Surface-Crack-Detection-In-Steel">Steel Crack Detection</a> — defects, found early</h4>
+      <sub>Computer-vision pipeline for steel-strip defect inspection using a custom CNN and EfficientNet-B0, with Grad-CAM showing where each defect is.</sub><br/><br/>
+      <img src="https://img.shields.io/badge/PyTorch-0d1117?style=flat-square&logo=pytorch&logoColor=39d353"/> <img src="https://img.shields.io/badge/EfficientNet-0d1117?style=flat-square"/> <img src="https://img.shields.io/badge/Grad--CAM-0d1117?style=flat-square"/>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🐉 Grabito — grab the goodness</h4>
-      <sub>Food discovery and ordering where searching a dish opens a cinematic 3D story — and menus turn into living 3D showcases.</sub><br/><br/>
-      <img src="https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=7cffcb"/> <img src="https://img.shields.io/badge/Three.js-0d1117?style=flat-square&logo=threedotjs&logoColor=f0f6fc"/> <img src="https://img.shields.io/badge/Spring%20Boot-0d1117?style=flat-square&logo=springboot&logoColor=39d353"/>
+      <h4>🏘️ <a href="https://ideociety.vercel.app">Ideociety</a> — the society that runs itself</h4>
+      <sub>Smart residential society platform — residents, admins and explainable AI in one place.</sub><br/><br/>
+      <a href="https://ideociety.vercel.app"><img src="https://img.shields.io/badge/%E2%97%8F%20live-39d353?style=flat-square&labelColor=0d1117"/></a> <img src="https://img.shields.io/badge/Spring%20Boot-0d1117?style=flat-square&logo=springboot&logoColor=39d353"/> <img src="https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=7cffcb"/> <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=26a641"/>
     </td>
     <td width="50%" valign="top">
-      <h4>🔎 QueryAI — talk to your data</h4>
-      <sub>Text-to-SQL analytics platform: ask a question in plain English, get the query, the result and the chart.</sub><br/><br/>
-      <img src="https://img.shields.io/badge/Spring%20Boot-0d1117?style=flat-square&logo=springboot&logoColor=39d353"/> <img src="https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=7cffcb"/> <img src="https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=26a641"/>
+      <h4>📉 <a href="https://github.com/warismittal/Customer-Churn-Prediction">Churn Prediction</a> — who leaves, and why</h4>
+      <sub>End-to-end telco churn prediction comparing four models — Gradient Boosting reached <b>0.84 ROC-AUC</b>.</sub><br/><br/>
+      <img src="https://img.shields.io/badge/scikit--learn-0d1117?style=flat-square&logo=scikitlearn&logoColor=f7931e"/> <img src="https://img.shields.io/badge/Pandas-0d1117?style=flat-square&logo=pandas&logoColor=7cffcb"/>
     </td>
   </tr>
 </table>
+
+<p align="center"><sub><b>Also building</b> · 🐉 Grabito — cinematic 3D food ordering · 🕵️ Deepfake Detector — Grad-CAM tamper maps · 🧠 <a href="https://github.com/warismittal/UCS420-Cognitive-Computing-">Cognitive Computing</a> · ☕ <a href="https://github.com/warismittal/ENTERPRISE-WEB-APPLICATION-JAVA-">Enterprise Java apps</a></sub></p>
 
 <br/>
 
